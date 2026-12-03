@@ -1,5 +1,7 @@
 # Nerdy Papers
 
+**Play / download:** https://avsbf.itch.io/nerdy-papers
+
 Throw papers into the bin with a matching type. Complete the quota within 1 minute — then it grows. Every few throws pick a card: buff or debuff.
 
 ## How to play
